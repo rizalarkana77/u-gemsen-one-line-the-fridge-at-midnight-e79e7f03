@@ -5,17 +5,22 @@ import os
 from pathlib import Path
 
 LINE = (
-    "I opened the fridge at midnight and interrogated it like it had hidden "
-    "the snacks, when the real culprit was daytime me, who'd bought only "
-    "kale and confidence."
+    "At midnight I opened the fridge, stared at the leftover soup, closed "
+    "the door, and reopened it ten seconds later in case the soup had been "
+    "promoted to pizza while I wasn't looking."
 )
 
 
 def validate(line: str) -> str:
-    """Gate mirror: UTF-8 text, 1-280 chars, exactly one sentence."""
+    """Gate mirror: UTF-8 text, 1-280 chars, exactly one sentence, no newlines."""
     if not 1 <= len(line) <= 280:
         raise ValueError(f"line length {len(line)} outside 1-280")
-    if line.count(".") != 1 or not line.endswith("."):
+    if "\n" in line or "\r" in line:
+        raise ValueError("entry must be a single line")
+    if line != line.strip():
+        raise ValueError("entry must not have leading/trailing whitespace")
+    terminators = sum(line.count(mark) for mark in ".!?")
+    if terminators != 1 or not line.endswith((".", "!", "?")):
         raise ValueError("entry must be exactly one sentence")
     line.encode("utf-8")  # raises if not encodable
     return line

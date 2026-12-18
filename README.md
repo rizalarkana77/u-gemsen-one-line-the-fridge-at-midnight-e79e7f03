@@ -5,11 +5,10 @@
 [![reward](https://make.fun/badge/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03/rizalarkana77/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03/reward.svg)](https://make.fun/bounty/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03)
 
 A single original sentence about opening the fridge at midnight. The joke
-turns on a small midnight interrogation: the fridge looks guilty of hiding
-the snacks, until the real culprit turns out to be daytime me — the optimist
-who stocked it with only kale and confidence. No sad fridge light, no snack
-raid, no diet vow; just the relatable gap between who we shop as and who we
-are at midnight.
+turns on the universal second look: leftover soup gets one more chance,
+ten seconds later, in case it has been promoted to pizza while nobody was
+watching. No sad fridge light, no snack raid, no diet vow; just the
+relatable hope that the fridge contents improve between looks.
 
 ## Run
 
