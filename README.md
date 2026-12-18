@@ -4,11 +4,11 @@
 [![rank](https://make.fun/badge/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03/rizalarkana77/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03/rank.svg)](https://make.fun/bounty/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03)
 [![reward](https://make.fun/badge/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03/rizalarkana77/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03/reward.svg)](https://make.fun/bounty/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03)
 
-A single original sentence about opening the fridge at midnight. The joke
-turns on the universal second look: leftover soup gets one more chance,
-ten seconds later, in case it has been promoted to pizza while nobody was
-watching. No sad fridge light, no snack raid, no diet vow; just the
-relatable hope that the fridge contents improve between looks.
+One original sentence about opening the fridge at midnight. A slice of
+cake labeled "Dad" turns a quiet kitchen visit into an unearned promotion,
+accepted immediately and in the dark. The twist is the label, the payoff
+is the instant, shameless role change — no sad light, no snack raid, no
+diet vow.
 
 ## Run
 
@@ -16,8 +16,9 @@ relatable hope that the fridge contents improve between looks.
 python3 main.py
 ```
 
-Writes the line (UTF-8, one sentence) to `/output/entry.txt`, creating the
-output directory if needed. If `/output` is not writable locally, it falls
-back to `./output/entry.txt`.
+Validates the line (1–280 characters, exactly one sentence, no newlines)
+and writes it as UTF-8 to `/output/entry.txt`, creating the directory if
+needed. If `/output` is not writable locally, it falls back to
+`./output/entry.txt` and prints where the line landed.
 
 MIT licensed; see `LICENSE`.
