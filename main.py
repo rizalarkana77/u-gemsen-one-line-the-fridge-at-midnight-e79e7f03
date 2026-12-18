@@ -34,7 +34,7 @@ def main() -> None:
         output_dir.mkdir(parents=True, exist_ok=True)
         target = output_dir / "entry.txt"
         target.write_text(line, encoding="utf-8")
-    print(target)
+    print(f"wrote {len(line)} chars to {target}")
 
 
 if __name__ == "__main__":
